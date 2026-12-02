@@ -9,18 +9,21 @@
 # Input: arr[] = [“hello”, “world”]
 # Output: “”
 
-data = ["apple","ape","april"]
+data = ['geeksforgeeks','geeks','geek','geezer']
 data.sort()
 first = data[0]
 last = data[-1]
-minlen= min(len(first),len(last))
+minlen = min(len(first), len(last))
 res = ""
-
 i = 0
-while i < minlen and first[i] == last[i]:
-    res+=first[i]
-    i+=1
+while i <= minlen:
+    if first[i] == last[i]:
+        res+=first[i]
+        i+=1
+    else:
+        break
 print(res)
+
     
 
             
